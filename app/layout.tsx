@@ -9,7 +9,7 @@ const geist = Geist({
 
 export const metadata: Metadata = {
   title: "Alex Johnson Software",
-  description: "Indie SaaS products built by Alex Johnson.",
+  description: "Indie software built by Alex Johnson.",
 };
 
 export default function RootLayout({
